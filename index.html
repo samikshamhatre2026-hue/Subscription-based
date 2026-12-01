@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>STREAMORA | Premium Entertainment</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <div class="logo">STREAM<span>ORA</span></div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#movies">Movies</a>
+        <a href="#premium">Premium</a>
+    </nav>
+
+    <div class="header-buttons">
+        <button class="login" onclick="openModal('loginModal')">
+            Sign In
+        </button>
+
+        <button class="signup" onclick="openModal('signupModal')">
+            Sign Up
+        </button>
+    </div>
+
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <p class="gold">WELCOME TO STREAMORA</p>
+
+        <h1>
+            Unlimited Movies.
+            Unlimited Entertainment.
+        </h1>
+
+        <p>
+            Discover amazing movies, exclusive shows
+            and unforgettable entertainment.
+        </p>
+
+        <button class="gold-btn"
+        onclick="location.href='#movies'">
+            Explore Movies
+        </button>
+
+        <button class="outline-btn"
+        onclick="location.href='#premium'">
+            Get Premium
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- MOVIES SECTION -->
+
+<section class="movies" id="movies">
+
+    <p class="gold">EXPLORE ENTERTAINMENT</p>
+
+    <h2>Trending Movies</h2>
+
+    <p class="subtitle">
+        Discover your favourite movies and watch trailers.
+    </p>
+
+    <input
+    type="text"
+    id="search"
+    placeholder="Search your favourite movie..."
+    onkeyup="searchMovies()">
+
+    <div class="movie-grid" id="movieGrid">
+
+
+        <!-- MOVIE 1 -->
+
+        <div class="movie-card">
+
+            <img src="https://image.tmdb.org/t/p/w500/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg">
+
+            <div class="movie-info">
+
+                <h3>Inception</h3>
+
+                <p>Action | Sci-Fi</p>
+
+                <button onclick="trailer('YoHD9XEInc0','Inception')">
+                    ▶ Watch Trailer
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- MOVIE 2 -->
+
+        <div class="movie-card">
+
+            <img src="https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MwhS0ifs.jpg">
+
+            <div class="movie-info">
+
+                <h3>Interstellar</h3>
+
+                <p>Sci-Fi | Adventure</p>
+
+                <button onclick="trailer('zSWdZVtXT7E','Interstellar')">
+                    ▶ Watch Trailer
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- MOVIE 3 -->
+
+        <div class="movie-card">
+
+            <img src="https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg">
+
+            <div class="movie-info">
+
+                <h3>Spider-Man</h3>
+
+                <p>Action | Adventure</p>
+
+                <button onclick="trailer('JfVOs4VSpmA','Spider-Man No Way Home')">
+                    ▶ Watch Trailer
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- MOVIE 4 -->
+
+        <div class="movie-card">
+
+            <img src="https://image.tmdb.org/t/p/w500/or06FN3Dka5tukK1e9sl16pB3iy.jpg">
+
+            <div class="movie-info">
+
+                <h3>Avengers Endgame</h3>
+
+                <p>Action | Fantasy</p>
+
+                <button onclick="trailer('TcMBFSGVi1c','Avengers Endgame')">
+                    ▶ Watch Trailer
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- MOVIE 5 -->
+
+        <div class="movie-card">
+
+            <img src="https://image.tmdb.org/t/p/w500/d5NXSklXo0qyIYkgV94XAgMIckC.jpg">
+
+            <div class="movie-info">
+
+                <h3>Dune</h3>
+
+                <p>Sci-Fi | Adventure</p>
+
+                <button onclick="trailer('n9xhJrPXop4','Dune')">
+                    ▶ Watch Trailer
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- MOVIE 6 -->
+
+        <div class="movie-card">
+
+            <img src="https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg">
+
+            <div class="movie-info">
+
+                <h3>The Dark Knight</h3>
+
+                <p>Action | Thriller</p>
+
+                <button onclick="trailer('EXeTwQWrcwY','The Dark Knight')">
+                    ▶ Watch Trailer
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PREMIUM SECTION -->
+
+<section class="premium" id="premium">
+
+    <p class="gold">STREAMORA MEMBERSHIP</p>
+
+    <h2>Choose Your Premium Plan</h2>
+
+    <p class="subtitle">
+        Upgrade your entertainment experience.
+    </p>
+
+
+    <div class="plans">
+
+
+        <!-- BASIC -->
+
+        <div class="plan">
+
+            <h3>Basic</h3>
+
+            <h1>₹99<span>/month</span></h1>
+
+            <p>✔ HD Streaming</p>
+            <p>✔ Limited Movies</p>
+            <p>✔ 1 Device</p>
+
+            <button onclick="selectPlan('Basic')">
+                Choose Plan
+            </button>
+
+        </div>
+
+
+        <!-- PREMIUM -->
+
+        <div class="plan featured">
+
+            <div class="popular">
+                MOST POPULAR
+            </div>
+
+            <h3>Premium</h3>
+
+            <h1>₹199<span>/month</span></h1>
+
+            <p>✔ Full HD Streaming</p>
+            <p>✔ Unlimited Movies</p>
+            <p>✔ 2 Devices</p>
+            <p>✔ Exclusive Content</p>
+
+            <button onclick="selectPlan('Premium')">
+                Subscribe Now
+            </button>
+
+        </div>
+
+
+        <!-- ULTIMATE -->
+
+        <div class="plan">
+
+            <h3>Ultimate</h3>
+
+            <h1>₹299<span>/month</span></h1>
+
+            <p>✔ 4K Streaming</p>
+            <p>✔ Unlimited Movies</p>
+            <p>✔ 4 Devices</p>
+            <p>✔ Premium Access</p>
+
+            <button onclick="selectPlan('Ultimate')">
+                Choose Plan
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SIGN IN MODAL -->
+
+<div class="modal" id="loginModal">
+
+    <div class="modal-box">
+
+        <span class="close"
+        onclick="closeModal('loginModal')">×</span>
+
+        <h2>Welcome Back!</h2>
+
+        <p>Sign in to Streamora</p>
+
+        <input
+        type="email"
+        id="loginEmail"
+        placeholder="Email Address">
+
+        <input
+        type="password"
+        id="loginPassword"
+        placeholder="Password">
+
+        <button onclick="login()">
+            Sign In
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- SIGN UP MODAL -->
+
+<div class="modal" id="signupModal">
+
+    <div class="modal-box">
+
+        <span class="close"
+        onclick="closeModal('signupModal')">×</span>
+
+        <h2>Create Account</h2>
+
+        <p>Join Streamora Today!</p>
+
+        <input
+        type="text"
+        id="signupName"
+        placeholder="Full Name">
+
+        <input
+        type="email"
+        id="signupEmail"
+        placeholder="Email Address">
+
+        <input
+        type="password"
+        id="signupPassword"
+        placeholder="Create Password">
+
+        <button onclick="signup()">
+            Create Account
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- YOUTUBE TRAILER PLAYER -->
+
+<div class="trailer-modal" id="trailerModal">
+
+    <div class="trailer-container">
+
+        <button class="trailer-close"
+        onclick="closeTrailer()">
+            ×
+        </button>
+
+        <h2 id="trailerTitle">
+            Movie Trailer
+        </h2>
+
+        <div class="video-wrapper">
+
+            <iframe
+            id="trailerFrame"
+            src=""
+            title="Streamora Movie Trailer"
+            allow="autoplay; encrypted-media; picture-in-picture"
+            allowfullscreen>
+            </iframe>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h2>STREAMORA</h2>
+
+    <p>Your Entertainment. Your World.</p>
+
+    <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#movies">Movies</a>
+        <a href="#premium">Premium</a>
+    </div>
+
+    <p>© 2026 Streamora. All Rights Reserved.</p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+  </html>
